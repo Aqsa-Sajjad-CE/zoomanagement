@@ -1,0 +1,5 @@
+S101,Dolphin,8,200,Male,Saltwater,0,Carnivore
+S102,Shark,12,500,Female,Saltwater,1,Carnivore
+S103,Octopus,3,15,Male,Saltwater,1,Carnivore
+S104,Clownfish,1,0.2,Female,Saltwater,1,Omnivore
+S105,Starfish,5,0.5,Female,Saltwater,0,Detritivore
