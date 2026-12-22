@@ -1,0 +1,9 @@
+101,Dr. Ali,Veterinarian,Medical,0311-1234567,Morning,85000
+102,John Doe,Caretaker,Animals,0321-2345678,Morning,45000
+103,Jane Smith,Caretaker,Animals,0331-3456789,Evening,45000
+104,Bob Johnson,Caretaker,Animals,0341-4567890,Night,45000
+105,Alice Williams,Caretaker,Animals,0351-5678901,Morning,45000
+106,Charlie Brown,Caretaker,Animals,0361-6789012,Evening,45000
+107,Maria Khan,Ticket Officer,Front Desk,0371-7890123,Morning,38000
+108,Usman Raza,Security Guard,Security,0381-8901234,Night,35000
+109,Fatima Noor,Tour Guide,Visitor Mgmt,0391-9012345,Morning,40000
