@@ -1,0 +1,3 @@
+1001,Ahmed Khan,30,2024-05-01,10:00 AM,Adult
+1002,Sara Ali,10,2024-05-01,11:00 AM,Child
+1003,Malik Bashir,65,2024-05-02,09:00 AM,Senior
