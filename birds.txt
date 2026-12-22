@@ -1,0 +1,5 @@
+B101,Parrot,2,1.5,Female,Flying Bird
+B102,Eagle,5,6.8,Male,Bird of Prey
+B103,Penguin,4,15,Male,Flightless Bird
+B104,Peacock,3,5.2,Male,National Bird
+B105,Owl,6,3.1,Female,Nocturnal Bird
