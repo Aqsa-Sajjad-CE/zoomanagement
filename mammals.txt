@@ -1,0 +1,5 @@
+M101,Lion,5,190.5,Male,Carnivore
+M102,Elephant,12,540,Female,Herbivore
+M103,Tiger,4,220.3,Male,Carnivore
+M104,Monkey,3,35.2,Female,Omnivore
+M105,Horse,7,400,Male,Herbivore
