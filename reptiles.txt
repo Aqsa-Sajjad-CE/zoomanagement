@@ -1,0 +1,5 @@
+R101,Python,3,150,Male,Smooth Scales,0
+R102,Cobra,2,20,Male,Keeled Scales,1
+R103,Turtle,10,100,Female,Hard Scales,0
+R104,Lizard,1,0.5,Male,Soft Scales,0
+R105,Gecko,2,0.3,Female,Sticky Scales,0
